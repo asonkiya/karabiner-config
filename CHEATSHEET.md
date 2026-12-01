@@ -10,18 +10,18 @@ Caps Lock is the **Hyper** key (⌃⌥⇧⌘). Hold Hyper, tap a sublayer key, t
 
 | Key | Action |
 | --- | --- |
-| `Naga 1` | Copy |
-| `Naga 2` | Paste |
-| `Naga 3` | Cut |
-| `Naga 4` | Undo |
-| `Naga 5` | Redo |
-| `Naga 6` | Clipboard history |
-| `Naga 7` | Open default browser |
-| `Naga 8` | Open iTerm |
-| `Naga 9` | Open Discord |
-| `Naga 0` | Open Messages |
-| `Naga -` | Open WhatsApp |
-| `Naga =` | Open Claude |
+| `Naga 1` | Open default browser |
+| `Naga 2` | Open iTerm |
+| `Naga 3` | Open Claude |
+| `Naga 4` | Open Discord |
+| `Naga 5` | Open WhatsApp |
+| `Naga 6` | Open Messages |
+| `Naga 7` | Clipboard history |
+| `Naga 8` | Undo |
+| `Naga 9` | Redo |
+| `Naga 0` | Copy |
+| `Naga -` | Paste |
+| `Naga =` | Cut |
 
 ### Direct (`Hyper` + key)
 

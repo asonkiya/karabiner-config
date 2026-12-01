@@ -11,23 +11,23 @@ const rules: KarabinerRules[] = [
         // Razer Naga thumb grid: its 12 buttons arrive as the keys 1 … 0 - =,
         // gated here to the mouse so the real number row is untouched. First,
         // so it wins over every other binding of those keys (Trivia's digits).
-        //     1  2  3   copy / paste / cut
-        //     4  5  6   undo / redo / clipboard history
-        //     7  8  9   browser / iTerm / Discord
-        //     0  -  =   Messages / WhatsApp / Claude
+        //     1  2  3   browser / iTerm / Claude
+        //     4  5  6   Discord / WhatsApp / Messages
+        //     7  8  9   clipboard history / undo / redo
+        //     0  -  =   copy / paste / cut
         deviceKeys("Naga", NAGA_IDENTIFIERS, {
-                "1": { description: "Copy", to: [{ key_code: "c", modifiers: ["right_command"] }] },
-                "2": { description: "Paste", to: [{ key_code: "v", modifiers: ["right_command"] }] },
-                "3": { description: "Cut", icon: { symbol: "scissors" }, to: [{ key_code: "x", modifiers: ["right_command"] }] },
-                "4": { description: "Undo", to: [{ key_code: "z", modifiers: ["right_command"] }] },
-                "5": { description: "Redo", icon: { symbol: "arrow.uturn.forward" }, to: [{ key_code: "z", modifiers: ["right_command", "right_shift"] }] },
-                "6": { ...open("raycast://extensions/raycast/clipboard-history/clipboard-history"), description: "Clipboard history" },
-                "7": browser(),
-                "8": app("iTerm"),
-                "9": app("Discord"),
-                "0": app("Messages"),
-                hyphen: open("/Applications/WhatsApp.localized/WhatsApp.app"),
-                equal_sign: app("Claude"),
+                "1": browser(),
+                "2": app("iTerm"),
+                "3": app("Claude"),
+                "4": app("Discord"),
+                "5": open("/Applications/WhatsApp.localized/WhatsApp.app"),
+                "6": app("Messages"),
+                "7": { ...open("raycast://extensions/raycast/clipboard-history/clipboard-history"), description: "Clipboard history" },
+                "8": { description: "Undo", to: [{ key_code: "z", modifiers: ["right_command"] }] },
+                "9": { description: "Redo", icon: { symbol: "arrow.uturn.forward" }, to: [{ key_code: "z", modifiers: ["right_command", "right_shift"] }] },
+                "0": { description: "Copy", to: [{ key_code: "c", modifiers: ["right_command"] }] },
+                hyphen: { description: "Paste", to: [{ key_code: "v", modifiers: ["right_command"] }] },
+                equal_sign: { description: "Cut", icon: { symbol: "scissors" }, to: [{ key_code: "x", modifiers: ["right_command"] }] },
         }),
         // Hold the middle button: the wheel of those 12. A click is still a click.
         deviceWheelHold("Naga", NAGA_IDENTIFIERS, "button3"),

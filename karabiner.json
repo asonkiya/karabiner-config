@@ -30,7 +30,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Copy",
+                "description": "Open default browser",
                 "to": [
                   {
                     "send_user_command": {
@@ -41,10 +41,7 @@
                     }
                   },
                   {
-                    "key_code": "c",
-                    "modifiers": [
-                      "right_command"
-                    ]
+                    "shell_command": "open \"$(osascript -l JavaScript -e 'ObjC.import(\"AppKit\"); $.NSWorkspace.sharedWorkspace.URLForApplicationToOpenURL($.NSURL.URLWithString(\"https://\")).path.js')\""
                   }
                 ]
               },
@@ -64,7 +61,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Paste",
+                "description": "Open -a 'iTerm.app'",
                 "to": [
                   {
                     "send_user_command": {
@@ -75,10 +72,7 @@
                     }
                   },
                   {
-                    "key_code": "v",
-                    "modifiers": [
-                      "right_command"
-                    ]
+                    "shell_command": "open -a 'iTerm.app'"
                   }
                 ]
               },
@@ -98,7 +92,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Cut",
+                "description": "Open -a 'Claude.app'",
                 "to": [
                   {
                     "send_user_command": {
@@ -109,10 +103,7 @@
                     }
                   },
                   {
-                    "key_code": "x",
-                    "modifiers": [
-                      "right_command"
-                    ]
+                    "shell_command": "open -a 'Claude.app'"
                   }
                 ]
               },
@@ -132,7 +123,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Undo",
+                "description": "Open -a 'Discord.app'",
                 "to": [
                   {
                     "send_user_command": {
@@ -143,10 +134,7 @@
                     }
                   },
                   {
-                    "key_code": "z",
-                    "modifiers": [
-                      "right_command"
-                    ]
+                    "shell_command": "open -a 'Discord.app'"
                   }
                 ]
               },
@@ -166,7 +154,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Redo",
+                "description": "Open /Applications/WhatsApp.localized/WhatsApp.app",
                 "to": [
                   {
                     "send_user_command": {
@@ -177,11 +165,7 @@
                     }
                   },
                   {
-                    "key_code": "z",
-                    "modifiers": [
-                      "right_command",
-                      "right_shift"
-                    ]
+                    "shell_command": "open /Applications/WhatsApp.localized/WhatsApp.app"
                   }
                 ]
               },
@@ -201,7 +185,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Clipboard history",
+                "description": "Open -a 'Messages.app'",
                 "to": [
                   {
                     "send_user_command": {
@@ -212,7 +196,7 @@
                     }
                   },
                   {
-                    "shell_command": "open raycast://extensions/raycast/clipboard-history/clipboard-history"
+                    "shell_command": "open -a 'Messages.app'"
                   }
                 ]
               },
@@ -232,7 +216,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Open default browser",
+                "description": "Clipboard history",
                 "to": [
                   {
                     "send_user_command": {
@@ -243,7 +227,7 @@
                     }
                   },
                   {
-                    "shell_command": "open \"$(osascript -l JavaScript -e 'ObjC.import(\"AppKit\"); $.NSWorkspace.sharedWorkspace.URLForApplicationToOpenURL($.NSURL.URLWithString(\"https://\")).path.js')\""
+                    "shell_command": "open raycast://extensions/raycast/clipboard-history/clipboard-history"
                   }
                 ]
               },
@@ -263,7 +247,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Open -a 'iTerm.app'",
+                "description": "Undo",
                 "to": [
                   {
                     "send_user_command": {
@@ -274,7 +258,10 @@
                     }
                   },
                   {
-                    "shell_command": "open -a 'iTerm.app'"
+                    "key_code": "z",
+                    "modifiers": [
+                      "right_command"
+                    ]
                   }
                 ]
               },
@@ -294,7 +281,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Open -a 'Discord.app'",
+                "description": "Redo",
                 "to": [
                   {
                     "send_user_command": {
@@ -305,7 +292,11 @@
                     }
                   },
                   {
-                    "shell_command": "open -a 'Discord.app'"
+                    "key_code": "z",
+                    "modifiers": [
+                      "right_command",
+                      "right_shift"
+                    ]
                   }
                 ]
               },
@@ -325,7 +316,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Open -a 'Messages.app'",
+                "description": "Copy",
                 "to": [
                   {
                     "send_user_command": {
@@ -336,7 +327,10 @@
                     }
                   },
                   {
-                    "shell_command": "open -a 'Messages.app'"
+                    "key_code": "c",
+                    "modifiers": [
+                      "right_command"
+                    ]
                   }
                 ]
               },
@@ -356,7 +350,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Open /Applications/WhatsApp.localized/WhatsApp.app",
+                "description": "Paste",
                 "to": [
                   {
                     "send_user_command": {
@@ -367,7 +361,10 @@
                     }
                   },
                   {
-                    "shell_command": "open /Applications/WhatsApp.localized/WhatsApp.app"
+                    "key_code": "v",
+                    "modifiers": [
+                      "right_command"
+                    ]
                   }
                 ]
               },
@@ -387,7 +384,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Open -a 'Claude.app'",
+                "description": "Cut",
                 "to": [
                   {
                     "send_user_command": {
@@ -398,7 +395,10 @@
                     }
                   },
                   {
-                    "shell_command": "open -a 'Claude.app'"
+                    "key_code": "x",
+                    "modifiers": [
+                      "right_command"
+                    ]
                   }
                 ]
               }
