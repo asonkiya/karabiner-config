@@ -12,6 +12,22 @@ export interface Profile {
         selected?: boolean;
         virtual_hid_keyboard?: VirtualHidKeyboard;
         complex_modifications?: ComplexModifications;
+        devices?: DeviceSetting[];
+}
+
+/**
+ * Per-device settings — mirrors an entry in Karabiner's Settings -> Devices
+ * tab. The main knob is `ignore`: false = "Modify events" ON (Karabiner grabs
+ * the device so complex_modifications can act on it). A device that reports
+ * as a pointing device defaults to ignore:true, so a mouse with keyboard keys
+ * (the Naga) must be listed here with ignore:false for them to be remappable.
+ */
+export interface DeviceSetting {
+        identifiers: Identifiers;
+        ignore?: boolean;
+        manipulate_caps_lock_led?: boolean;
+        disable_built_in_keyboard_if_exists?: boolean;
+        treat_as_built_in_keyboard?: boolean;
 }
 
 export interface VirtualHidKeyboard {
@@ -76,7 +92,7 @@ type DeviceCondition = {
         description?: string;
 };
 
-interface Identifiers {
+export interface Identifiers {
         vendor_id?: number;
         product_id?: number;
         location_id?: number;
@@ -149,6 +165,7 @@ type ModifiersKeys =
 
 export interface From {
         key_code?: KeyCode;
+        pointing_button?: string;
         simultaneous?: SimultaneousFrom[];
         simultaneous_options?: SimultaneousOptions;
         modifiers?: Modifiers;

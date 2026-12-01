@@ -793,6 +793,107 @@
         }
       ]
     },
+    "_naga": {
+      "title": "Naga",
+      "items": [
+        {
+          "key": "1",
+          "code": "1",
+          "label": "Copy",
+          "icon": {
+            "symbol": "doc.on.doc"
+          }
+        },
+        {
+          "key": "2",
+          "code": "2",
+          "label": "Paste",
+          "icon": {
+            "symbol": "doc.on.clipboard"
+          }
+        },
+        {
+          "key": "3",
+          "code": "3",
+          "label": "Cut",
+          "icon": {
+            "symbol": "scissors"
+          }
+        },
+        {
+          "key": "4",
+          "code": "4",
+          "label": "Undo",
+          "icon": {
+            "symbol": "arrow.uturn.backward"
+          }
+        },
+        {
+          "key": "5",
+          "code": "5",
+          "label": "Redo",
+          "icon": {
+            "symbol": "arrow.uturn.forward"
+          }
+        },
+        {
+          "key": "6",
+          "code": "6",
+          "label": "Clipboard history",
+          "icon": {
+            "bundle": "com.raycast.macos"
+          }
+        },
+        {
+          "key": "7",
+          "code": "7",
+          "label": "Default browser",
+          "icon": {
+            "browser": true
+          }
+        },
+        {
+          "key": "8",
+          "code": "8",
+          "label": "ITerm",
+          "icon": {
+            "app": "iTerm"
+          }
+        },
+        {
+          "key": "9",
+          "code": "9",
+          "label": "Discord",
+          "icon": {
+            "app": "Discord"
+          }
+        },
+        {
+          "key": "0",
+          "code": "0",
+          "label": "Messages",
+          "icon": {
+            "app": "Messages"
+          }
+        },
+        {
+          "key": "-",
+          "code": "hyphen",
+          "label": "WhatsApp",
+          "icon": {
+            "app": "/Applications/WhatsApp.localized/WhatsApp.app"
+          }
+        },
+        {
+          "key": "=",
+          "code": "equal_sign",
+          "label": "Claude",
+          "icon": {
+            "app": "Claude"
+          }
+        }
+      ]
+    },
     "g.hyphen": {
       "title": "Remove a game",
       "items": [
@@ -1193,19 +1294,19 @@
       "title": "Open apps",
       "items": [
         {
-          "key": "G",
-          "code": "g",
-          "label": "Godot",
-          "icon": {
-            "app": "Godot"
-          }
-        },
-        {
           "key": "T",
           "code": "t",
           "label": "ITerm",
           "icon": {
             "app": "iTerm"
+          }
+        },
+        {
+          "key": "G",
+          "code": "g",
+          "label": "Default browser",
+          "icon": {
+            "browser": true
           }
         },
         {
@@ -1885,6 +1986,107 @@
         }
       ]
     },
+    "_naga": {
+      "title": "Naga",
+      "items": [
+        {
+          "key": "1",
+          "code": "1",
+          "label": "Copy",
+          "icon": {
+            "symbol": "doc.on.doc"
+          }
+        },
+        {
+          "key": "2",
+          "code": "2",
+          "label": "Paste",
+          "icon": {
+            "symbol": "doc.on.clipboard"
+          }
+        },
+        {
+          "key": "3",
+          "code": "3",
+          "label": "Cut",
+          "icon": {
+            "symbol": "scissors"
+          }
+        },
+        {
+          "key": "4",
+          "code": "4",
+          "label": "Undo",
+          "icon": {
+            "symbol": "arrow.uturn.backward"
+          }
+        },
+        {
+          "key": "5",
+          "code": "5",
+          "label": "Redo",
+          "icon": {
+            "symbol": "arrow.uturn.forward"
+          }
+        },
+        {
+          "key": "6",
+          "code": "6",
+          "label": "Clipboard history",
+          "icon": {
+            "bundle": "com.raycast.macos"
+          }
+        },
+        {
+          "key": "7",
+          "code": "7",
+          "label": "Default browser",
+          "icon": {
+            "browser": true
+          }
+        },
+        {
+          "key": "8",
+          "code": "8",
+          "label": "ITerm",
+          "icon": {
+            "app": "iTerm"
+          }
+        },
+        {
+          "key": "9",
+          "code": "9",
+          "label": "Discord",
+          "icon": {
+            "app": "Discord"
+          }
+        },
+        {
+          "key": "0",
+          "code": "0",
+          "label": "Messages",
+          "icon": {
+            "app": "Messages"
+          }
+        },
+        {
+          "key": "-",
+          "code": "hyphen",
+          "label": "WhatsApp",
+          "icon": {
+            "app": "/Applications/WhatsApp.localized/WhatsApp.app"
+          }
+        },
+        {
+          "key": "=",
+          "code": "equal_sign",
+          "label": "Claude",
+          "icon": {
+            "app": "Claude"
+          }
+        }
+      ]
+    },
     "j": {
       "title": "Sessions (tmux)",
       "items": [
@@ -2537,6 +2739,107 @@
           "key": "→",
           "code": "right_arrow",
           "label": "Full translate cycle"
+        }
+      ]
+    },
+    "_naga": {
+      "title": "Naga",
+      "items": [
+        {
+          "key": "1",
+          "code": "1",
+          "label": "Copy",
+          "icon": {
+            "symbol": "doc.on.doc"
+          }
+        },
+        {
+          "key": "2",
+          "code": "2",
+          "label": "Paste",
+          "icon": {
+            "symbol": "doc.on.clipboard"
+          }
+        },
+        {
+          "key": "3",
+          "code": "3",
+          "label": "Cut",
+          "icon": {
+            "symbol": "scissors"
+          }
+        },
+        {
+          "key": "4",
+          "code": "4",
+          "label": "Undo",
+          "icon": {
+            "symbol": "arrow.uturn.backward"
+          }
+        },
+        {
+          "key": "5",
+          "code": "5",
+          "label": "Redo",
+          "icon": {
+            "symbol": "arrow.uturn.forward"
+          }
+        },
+        {
+          "key": "6",
+          "code": "6",
+          "label": "Clipboard history",
+          "icon": {
+            "bundle": "com.raycast.macos"
+          }
+        },
+        {
+          "key": "7",
+          "code": "7",
+          "label": "Default browser",
+          "icon": {
+            "browser": true
+          }
+        },
+        {
+          "key": "8",
+          "code": "8",
+          "label": "ITerm",
+          "icon": {
+            "app": "iTerm"
+          }
+        },
+        {
+          "key": "9",
+          "code": "9",
+          "label": "Discord",
+          "icon": {
+            "app": "Discord"
+          }
+        },
+        {
+          "key": "0",
+          "code": "0",
+          "label": "Messages",
+          "icon": {
+            "app": "Messages"
+          }
+        },
+        {
+          "key": "-",
+          "code": "hyphen",
+          "label": "WhatsApp",
+          "icon": {
+            "app": "/Applications/WhatsApp.localized/WhatsApp.app"
+          }
+        },
+        {
+          "key": "=",
+          "code": "equal_sign",
+          "label": "Claude",
+          "icon": {
+            "app": "Claude"
+          }
         }
       ]
     },
@@ -3298,6 +3601,107 @@
           "label": "Close tab",
           "icon": {
             "symbol": "xmark"
+          }
+        }
+      ]
+    },
+    "_naga": {
+      "title": "Naga",
+      "items": [
+        {
+          "key": "1",
+          "code": "1",
+          "label": "Copy",
+          "icon": {
+            "symbol": "doc.on.doc"
+          }
+        },
+        {
+          "key": "2",
+          "code": "2",
+          "label": "Paste",
+          "icon": {
+            "symbol": "doc.on.clipboard"
+          }
+        },
+        {
+          "key": "3",
+          "code": "3",
+          "label": "Cut",
+          "icon": {
+            "symbol": "scissors"
+          }
+        },
+        {
+          "key": "4",
+          "code": "4",
+          "label": "Undo",
+          "icon": {
+            "symbol": "arrow.uturn.backward"
+          }
+        },
+        {
+          "key": "5",
+          "code": "5",
+          "label": "Redo",
+          "icon": {
+            "symbol": "arrow.uturn.forward"
+          }
+        },
+        {
+          "key": "6",
+          "code": "6",
+          "label": "Clipboard history",
+          "icon": {
+            "bundle": "com.raycast.macos"
+          }
+        },
+        {
+          "key": "7",
+          "code": "7",
+          "label": "Default browser",
+          "icon": {
+            "browser": true
+          }
+        },
+        {
+          "key": "8",
+          "code": "8",
+          "label": "ITerm",
+          "icon": {
+            "app": "iTerm"
+          }
+        },
+        {
+          "key": "9",
+          "code": "9",
+          "label": "Discord",
+          "icon": {
+            "app": "Discord"
+          }
+        },
+        {
+          "key": "0",
+          "code": "0",
+          "label": "Messages",
+          "icon": {
+            "app": "Messages"
+          }
+        },
+        {
+          "key": "-",
+          "code": "hyphen",
+          "label": "WhatsApp",
+          "icon": {
+            "app": "/Applications/WhatsApp.localized/WhatsApp.app"
+          }
+        },
+        {
+          "key": "=",
+          "code": "equal_sign",
+          "label": "Claude",
+          "icon": {
+            "app": "Claude"
           }
         }
       ]

@@ -4,7 +4,13 @@
 -- Managed from karabiner-config repo.
 
 local config = require("apps")
-local karabiner = '"/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli"'
+-- karabiner_cli moved into the app bundle in Karabiner-Elements 17; fall back
+-- to the pre-17 location so this works on either version.
+local karabinerCli = "/Applications/Karabiner-Elements.app/Contents/Helpers/karabiner_cli"
+if not hs.fs.attributes(karabinerCli) then
+    karabinerCli = "/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli"
+end
+local karabiner = '"' .. karabinerCli .. '"'
 
 -- Load the IPC message port so the `hs` CLI can drive reloads/queries
 -- (e.g. `hs -c "hs.reload()"`) without a manual menubar click.

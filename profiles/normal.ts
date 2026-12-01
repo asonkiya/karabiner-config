@@ -1,6 +1,6 @@
 import { KarabinerRules, Profile } from "../types";
 import { createHyperSubLayers, app, open,
-        little, littleClose, littlePromote, window, cmdSublayer, switchMode, appAndSwitchMode, whenNormal, whenMode, hudEvent, keysWheelHold, browser, whenNotMode } from "../utils";
+        little, littleClose, littlePromote, deviceKeys, deviceWheelHold, NAGA_IDENTIFIERS, NAGA_DEVICE_SETTINGS, window, cmdSublayer, switchMode, appAndSwitchMode, whenNormal, whenMode, hudEvent, keysWheelHold, browser, whenNotMode } from "../utils";
 import { vimMode, vimModeRules } from "./vim-mode";
 import { programmingRules } from "./programming";
 import { readingRules } from "./reading";
@@ -8,6 +8,29 @@ import { triviaRules, gamesSublayer } from "./trivia";
 import { sessionsSublayer } from "./sessions";
 
 const rules: KarabinerRules[] = [
+        // Razer Naga thumb grid: its 12 buttons arrive as the keys 1 … 0 - =,
+        // gated here to the mouse so the real number row is untouched. First,
+        // so it wins over every other binding of those keys (Trivia's digits).
+        //     1  2  3   copy / paste / cut
+        //     4  5  6   undo / redo / clipboard history
+        //     7  8  9   browser / iTerm / Discord
+        //     0  -  =   Messages / WhatsApp / Claude
+        deviceKeys("Naga", NAGA_IDENTIFIERS, {
+                "1": { description: "Copy", to: [{ key_code: "c", modifiers: ["right_command"] }] },
+                "2": { description: "Paste", to: [{ key_code: "v", modifiers: ["right_command"] }] },
+                "3": { description: "Cut", icon: { symbol: "scissors" }, to: [{ key_code: "x", modifiers: ["right_command"] }] },
+                "4": { description: "Undo", to: [{ key_code: "z", modifiers: ["right_command"] }] },
+                "5": { description: "Redo", icon: { symbol: "arrow.uturn.forward" }, to: [{ key_code: "z", modifiers: ["right_command", "right_shift"] }] },
+                "6": { ...open("raycast://extensions/raycast/clipboard-history/clipboard-history"), description: "Clipboard history" },
+                "7": browser(),
+                "8": app("iTerm"),
+                "9": app("Discord"),
+                "0": app("Messages"),
+                hyphen: open("/Applications/WhatsApp.localized/WhatsApp.app"),
+                equal_sign: app("Claude"),
+        }),
+        // Hold the middle button: the wheel of those 12. A click is still a click.
+        deviceWheelHold("Naga", NAGA_IDENTIFIERS, "button3"),
         // Define the Hyper key itself
         {
                 description: "Hyper Key (⌃⌥⇧⌘)",
@@ -418,4 +441,6 @@ export const normalProfile: Profile = {
         complex_modifications: {
                 rules,
         },
+        // Have Karabiner grab the Naga, or its thumb-grid bindings never fire.
+        devices: NAGA_DEVICE_SETTINGS,
 };

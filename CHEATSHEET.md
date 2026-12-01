@@ -6,6 +6,23 @@ Caps Lock is the **Hyper** key (⌃⌥⇧⌘). Hold Hyper, tap a sublayer key, t
 
 ## All modes
 
+### Bare keys
+
+| Key | Action |
+| --- | --- |
+| `Naga 1` | Copy |
+| `Naga 2` | Paste |
+| `Naga 3` | Cut |
+| `Naga 4` | Undo |
+| `Naga 5` | Redo |
+| `Naga 6` | Clipboard history |
+| `Naga 7` | Open default browser |
+| `Naga 8` | Open iTerm |
+| `Naga 9` | Open Discord |
+| `Naga 0` | Open Messages |
+| `Naga -` | Open WhatsApp |
+| `Naga =` | Open Claude |
+
 ### Direct (`Hyper` + key)
 
 | Key | Action |
@@ -255,7 +272,6 @@ Caps Lock is the **Hyper** key (⌃⌥⇧⌘). Hold Hyper, tap a sublayer key, t
 
 | Key | Action |
 | --- | --- |
-| `O G` | Open Godot |
 | `O T` | Open iTerm |
 
 ### `Hyper V` — Movement / Vim

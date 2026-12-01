@@ -1,4 +1,4 @@
-import { To, KeyCode, Manipulator, KarabinerRules, Profile, KarabinerConfig } from "./types";
+import { To, KeyCode, Manipulator, KarabinerRules, Profile, KarabinerConfig, DeviceSetting, Identifiers } from "./types";
 
 export function profilesToConfig(profiles: Profile[]): string {
         const config: KarabinerConfig = {
@@ -232,6 +232,84 @@ export function bareKey(
         };
         if (icon) HUD_ICONS.set(m, icon);
         return m;
+}
+
+/**
+ * Razer Naga V2 HyperSpeed thumb grid. Its 12 side buttons are sent as plain
+ * keyboard keys (1 … 9, 0, -, =), the same as the number row except for the
+ * device they come from, so the bindings are gated on the device (`device_if`).
+ *
+ * Matched on Razer's vendor id alone: the product id differs by connection
+ * ("Naga V2 HS" over Bluetooth LE is 181, the 2.4 GHz dongle another) and
+ * this is the only Razer device here.
+ */
+export const NAGA_IDENTIFIERS: Identifiers[] = [{ vendor_id: 1678 }];
+
+/**
+ * Makes Karabiner grab the Naga, without which none of the above can fire:
+ * over Bluetooth it is one device that is both keyboard and pointing device,
+ * and Karabiner leaves pointing devices alone unless told otherwise. Device
+ * settings match on the whole (vendor, product, is_keyboard,
+ * is_pointing_device) tuple — vendor alone matches nothing. Over the dongle
+ * the keyboard interface is a keyboard-only device and is grabbed by default.
+ * Declared here so a build does not wipe the Settings -> Devices toggle.
+ */
+export const NAGA_DEVICE_SETTINGS: DeviceSetting[] = [
+        { identifiers: { vendor_id: 1678, product_id: 181, is_keyboard: true, is_pointing_device: true }, ignore: false },
+];
+
+/**
+ * Bare-key bindings that only fire for keys coming from one device, so the
+ * same key on every other keyboard is untouched. `name` labels them in the
+ * cheatsheet (as "<name> <key>") and names their HUD menu, `_<name lowercased>`
+ * (deviceMenu), which lists them in the order written here, 0 after 9. Put
+ * the rule ahead of anything else bound to those keys (Trivia's bare digits),
+ * since the first match wins.
+ */
+export function deviceKeys(
+        name: string,
+        identifiers: Identifiers[],
+        bindings: { [key_code in KeyCode]?: LayerCommand }
+): KarabinerRules {
+        return {
+                description: `${name} keys`,
+                // JS lists "0" ahead of every other key; the row it sits on ends with it.
+                manipulators: ordered(Object.keys(bindings) as KeyCode[], [..."123456789"] as KeyCode[]).map((key) =>
+                        bareKey(key, bindings[key]!, [{ type: "device_if", identifiers, description: name }])
+                ),
+        };
+}
+
+/** The HUD menu a device's keys are collected into (cheatsheet.ts). */
+export const deviceMenu = (name: string) => `_${name.toLowerCase()}`;
+
+/**
+ * Hold a mouse button on one device to show that device's key wheel, as Caps
+ * Lock does for the Hyper wheel; a plain click (released within `tapMs`) still
+ * goes through as the button itself. The wheel waits out the HUD's own hold
+ * delay, so a click never flashes it.
+ */
+export function deviceWheelHold(
+        name: string,
+        identifiers: Identifiers[],
+        button: string,
+        tapMs = 350
+): KarabinerRules {
+        return {
+                description: `${name}: hold ${button} = key wheel`,
+                manipulators: [
+                        {
+                                type: "basic",
+                                description: `Show the ${name} key wheel (click = ${button})`,
+                                from: { pointing_button: button, modifiers: { optional: ["any"] } },
+                                conditions: [{ type: "device_if", identifiers, description: name }],
+                                to: [hudEvent({ hud: "show", layer: deviceMenu(name) })],
+                                to_after_key_up: [hudEvent({ hud: "hide" })],
+                                to_if_alone: [{ pointing_button: button }],
+                                parameters: { "basic.to_if_alone_timeout_milliseconds": tapMs },
+                        },
+                ],
+        };
 }
 
 /**
@@ -987,7 +1065,8 @@ export function openAndSwitch(what: string, profileName: string): LayerCommand {
         return {
                 to: [
                         {
-                                shell_command: `open ${what} && "/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli" --select-profile "${profileName}"`,
+                                // karabiner_cli moved into the app bundle in v17; fall back to the old path.
+                                shell_command: `open ${what} && K=/Applications/Karabiner-Elements.app/Contents/Helpers/karabiner_cli; [ -x "$K" ] || K="/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli"; "$K" --select-profile "${profileName}"`,
                         },
                 ],
                 description: `Open ${what} & switch to profile: ${profileName}`,

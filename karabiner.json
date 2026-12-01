@@ -12,6 +12,454 @@
       "complex_modifications": {
         "rules": [
           {
+            "description": "Naga keys",
+            "manipulators": [
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "1"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Copy",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "1"
+                      }
+                    }
+                  },
+                  {
+                    "key_code": "c",
+                    "modifiers": [
+                      "right_command"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "2"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Paste",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "2"
+                      }
+                    }
+                  },
+                  {
+                    "key_code": "v",
+                    "modifiers": [
+                      "right_command"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "3"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Cut",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "3"
+                      }
+                    }
+                  },
+                  {
+                    "key_code": "x",
+                    "modifiers": [
+                      "right_command"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "4"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Undo",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "4"
+                      }
+                    }
+                  },
+                  {
+                    "key_code": "z",
+                    "modifiers": [
+                      "right_command"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "5"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Redo",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "5"
+                      }
+                    }
+                  },
+                  {
+                    "key_code": "z",
+                    "modifiers": [
+                      "right_command",
+                      "right_shift"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "6"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Clipboard history",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "6"
+                      }
+                    }
+                  },
+                  {
+                    "shell_command": "open raycast://extensions/raycast/clipboard-history/clipboard-history"
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "7"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Open default browser",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "7"
+                      }
+                    }
+                  },
+                  {
+                    "shell_command": "open \"$(osascript -l JavaScript -e 'ObjC.import(\"AppKit\"); $.NSWorkspace.sharedWorkspace.URLForApplicationToOpenURL($.NSURL.URLWithString(\"https://\")).path.js')\""
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "8"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Open -a 'iTerm.app'",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "8"
+                      }
+                    }
+                  },
+                  {
+                    "shell_command": "open -a 'iTerm.app'"
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "9"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Open -a 'Discord.app'",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "9"
+                      }
+                    }
+                  },
+                  {
+                    "shell_command": "open -a 'Discord.app'"
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "0"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Open -a 'Messages.app'",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "0"
+                      }
+                    }
+                  },
+                  {
+                    "shell_command": "open -a 'Messages.app'"
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "hyphen"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Open /Applications/WhatsApp.localized/WhatsApp.app",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "hyphen"
+                      }
+                    }
+                  },
+                  {
+                    "shell_command": "open /Applications/WhatsApp.localized/WhatsApp.app"
+                  }
+                ]
+              },
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "equal_sign"
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "description": "Open -a 'Claude.app'",
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "press",
+                        "code": "equal_sign"
+                      }
+                    }
+                  },
+                  {
+                    "shell_command": "open -a 'Claude.app'"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "Naga: hold button3 = key wheel",
+            "manipulators": [
+              {
+                "type": "basic",
+                "description": "Show the Naga key wheel (click = button3)",
+                "from": {
+                  "pointing_button": "button3",
+                  "modifiers": {
+                    "optional": [
+                      "any"
+                    ]
+                  }
+                },
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "vendor_id": 1678
+                      }
+                    ],
+                    "description": "Naga"
+                  }
+                ],
+                "to": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "show",
+                        "layer": "_naga"
+                      }
+                    }
+                  }
+                ],
+                "to_after_key_up": [
+                  {
+                    "send_user_command": {
+                      "payload": {
+                        "hud": "hide"
+                      }
+                    }
+                  }
+                ],
+                "to_if_alone": [
+                  {
+                    "pointing_button": "button3"
+                  }
+                ],
+                "parameters": {
+                  "basic.to_if_alone_timeout_milliseconds": 350
+                }
+              }
+            ]
+          },
+          {
             "description": "Hyper Key (⌃⌥⇧⌘)",
             "manipulators": [
               {
@@ -23515,43 +23963,6 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
-                      }
-                    }
-                  },
-                  {
-                    "shell_command": "open -a 'Godot.app'"
-                  }
-                ],
-                "description": "Open -a 'Godot.app'",
-                "type": "basic",
-                "from": {
-                  "key_code": "g",
-                  "modifiers": {
-                    "optional": [
-                      "any"
-                    ]
-                  }
-                },
-                "conditions": [
-                  {
-                    "type": "variable_if",
-                    "name": "hyper_sublayer_o",
-                    "value": 1
-                  },
-                  {
-                    "type": "variable_if",
-                    "name": "programming",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "to": [
-                  {
-                    "send_user_command": {
-                      "payload": {
-                        "hud": "press",
                         "code": "t"
                       }
                     }
@@ -30363,7 +30774,18 @@
             ]
           }
         ]
-      }
+      },
+      "devices": [
+        {
+          "identifiers": {
+            "vendor_id": 1678,
+            "product_id": 181,
+            "is_keyboard": true,
+            "is_pointing_device": true
+          },
+          "ignore": false
+        }
+      ]
     }
   ]
 }

@@ -44,7 +44,6 @@ export const programmingRules: KarabinerRules[] = createHyperSubLayers({
 
         // o = "Open" apps
         o: {
-                g: app("Godot"),
                 t: app("iTerm"),
         },
 

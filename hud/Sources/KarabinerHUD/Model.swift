@@ -102,6 +102,9 @@ enum Model {
     // otherwise an even split.
     static func rings(_ items: [Item]) -> [[Item]] {
         if items.count <= 10 { return [items] }
+        // A dozen keys of one grid (the Naga's 1…0 - =) stay one ring: a
+        // second ring of two wedges reads worse than twelve slimmer ones.
+        if items.count <= 12 && !items.contains(where: { $0.isGroup }) { return [items] }
         if items.contains(where: { $0.isGroup }) {
             return [items.filter { $0.isGroup }, items.filter { !$0.isGroup }]
         }

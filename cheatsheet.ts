@@ -1,7 +1,7 @@
 import fs from "fs";
 import { normalProfile } from "./profiles/normal";
 import { Manipulator, To, KarabinerRules } from "./types";
-import { HUD_DYNAMIC, HUD_ICONS, HudIcon } from "./utils";
+import { HUD_DYNAMIC, HUD_ICONS, HudIcon, deviceMenu } from "./utils";
 
 // ---------------------------------------------------------------------------
 // Cheatsheet generator
@@ -349,6 +349,8 @@ const dynamicRows = new Set<string>(); // one cheatsheet row per dynamic menu
 // Pseudo-sublayer for a runtime mode's bare keys: its `_keys` wheel, which the
 // HUD shows unprompted when the mode is entered.
 const KEYS = "_keys";
+// Pseudo-sublayers for device-gated bare keys (utils.ts deviceKeys): menu -> title.
+const deviceTitles = new Map<string, string>();
 const KEYS_MODES: Mode[] = ["Programming", "Reading", "Trivia"];
 // Sublayer group icons for the top-level wheel, keyed "<mode>:<sublayer key>"
 // (explicit `icon` on a sublayer map, carried on its toggle manipulator).
@@ -472,8 +474,15 @@ for (const rule of normalProfile.complex_modifications!.rules) {
                         modeData(mode).direct.push({ key: fromLabel, action });
                         entries.push({ mode, sublayer: null, key: fromLabel, code: fromKey, label, app: bundles, icon });
                 } else if (fromKey) {
-                        // Bare-key remap (mode-gated: reading, trivia, vim).
-                        modeData(mode).bare.push({ key: fromLabel, action });
+                        // Bare-key remap (mode-gated: reading, trivia, vim), or one
+                        // gated to a device (utils.ts deviceKeys), named in its key.
+                        const device = (conds?.find((c) => (c as any).type === "device_if") as any)?.description;
+                        modeData(mode).bare.push({ key: device ? `${device} ${fromLabel}` : fromLabel, action });
+                        if (device) {
+                                // The device's own wheel (utils.ts deviceWheelHold shows it).
+                                deviceTitles.set(deviceMenu(device), device);
+                                entries.push({ mode, sublayer: deviceMenu(device), key: fromLabel, code: fromKey, label, app: bundles, icon });
+                        }
                         if (KEYS_MODES.includes(mode))
                                 entries.push({ mode, sublayer: KEYS, key: fromLabel, code: fromKey, label, app: bundles, icon });
                 }
@@ -640,7 +649,7 @@ for (const rt of RUNTIME_MODES) {
         const subKeys = sortSublayers([...subs.keys()]);
         for (const s of subKeys) {
                 menus[s] = {
-                        title: s === KEYS ? "Keys" : sublayerLabel(MODE_OF[rt], s) || sublayerKeys(s),
+                        title: s === KEYS ? "Keys" : deviceTitles.get(s) ?? (sublayerLabel(MODE_OF[rt], s) || sublayerKeys(s)),
                         items: flat(subs.get(s)!),
                 };
                 if (providers.has(s)) menus[s].provider = providers.get(s);
@@ -648,7 +657,7 @@ for (const rt of RUNTIME_MODES) {
         menus._top = {
                 title: "Hyper",
                 items: [
-                        ...subKeys.filter((s) => s !== KEYS && !s.includes(".")).map((s) => {   // steps are reached from inside their sublayer
+                        ...subKeys.filter((s) => !s.startsWith("_") && !s.includes(".")).map((s) => {   // pseudo-menus aren't Hyper keys; steps are reached from inside their sublayer
                                 const item: HudItem = { key: keyLabel(s), code: s, label: menus[s].title, group: true };
                                 const g = gate.get(s);
                                 if (g && g.size) item.app = [...g];   // the whole sublayer is app-gated: hide its wedge elsewhere
