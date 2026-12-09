@@ -135,11 +135,6 @@ function humanizeShell(cmd: string): string | null {
         }
         m = cmd.match(/raycast:\/\/([^'"?\s]+)/);
         if (m) return `Raycast: ${m[1].replace(/-/g, " ")}`;
-        // hammerspoon://little?url=<encoded> — utils.ts littleZen(): a URL in a Little Zen window
-        m = cmd.match(/hammerspoon:\/\/little\?url=([^'"\s&]+)/);
-        if (m) return `Open ${decodeURIComponent(m[1]).replace(/^https?:\/\//, "")}`;
-        if (/hammerspoon:\/\/littleclose\b/.test(cmd)) return "Close Little Zen";
-        if (/hammerspoon:\/\/littlepromote\b/.test(cmd)) return "Open Little Zen page in main Zen";
         // open <url>
         m = cmd.match(/open\s+(?:-g\s+)?['"]?(https?:\/\/[^'"\s]+)/);
         if (m) return `Open ${m[1].replace(/^https?:\/\//, "")}`;
@@ -164,14 +159,7 @@ function humanizeTo(events?: To[]): string {
         const pieces: string[] = [];
         for (const e of events) {
                 if (e.set_variable) continue; // plumbing
-                if (e.send_user_command) {
-                        // utils.ts little*(): the floating web card. Anything else is a HUD ping, plumbing.
-                        const card = (e.send_user_command.payload as any)?.little;
-                        if (typeof card?.open === "string") pieces.push(`Open ${card.open.replace(/^https?:\/\//, "")}`);
-                        else if (card === "close") pieces.push("Close the web card");
-                        else if (card === "promote") pieces.push("Open the web card's page in the browser");
-                        continue;
-                }
+                if (e.send_user_command) continue; // HUD ping, plumbing
                 if (e.shell_command?.includes("hammerspoon://hud")) continue; // HUD ping (Hammerspoon renderer), plumbing
                 if (e.key_code) {
                         pieces.push(modSymbols(e.modifiers) + keyLabel(e.key_code));

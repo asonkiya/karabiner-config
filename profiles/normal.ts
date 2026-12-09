@@ -1,6 +1,6 @@
 import { KarabinerRules, Profile } from "../types";
 import { createHyperSubLayers, app, open,
-        little, littleClose, littlePromote, deviceKeys, deviceWheelHold, NAGA_IDENTIFIERS, NAGA_DEVICE_SETTINGS, window, cmdSublayer, switchMode, appAndSwitchMode, whenNormal, whenMode, hudEvent, keysWheelHold, browser, whenNotMode } from "../utils";
+        deviceKeys, deviceWheelHold, NAGA_IDENTIFIERS, NAGA_DEVICE_SETTINGS, window, cmdSublayer, switchMode, appAndSwitchMode, whenNormal, whenMode, hudEvent, keysWheelHold, browser, whenNotMode } from "../utils";
 import { vimMode, vimModeRules } from "./vim-mode";
 import { programmingRules } from "./programming";
 import { readingRules } from "./reading";
@@ -12,16 +12,16 @@ const rules: KarabinerRules[] = [
         // gated here to the mouse so the real number row is untouched. First,
         // so it wins over every other binding of those keys (Trivia's digits).
         //     1  2  3   browser / iTerm / Claude
-        //     4  5  6   Discord / WhatsApp / Messages
+        //     4  5  6   ZenNotes / Discord / WhatsApp
         //     7  8  9   clipboard history / undo / redo
         //     0  -  =   copy / paste / cut
         deviceKeys("Naga", NAGA_IDENTIFIERS, {
                 "1": browser(),
                 "2": app("iTerm"),
                 "3": app("Claude"),
-                "4": app("Discord"),
-                "5": open("/Applications/WhatsApp.localized/WhatsApp.app"),
-                "6": app("Messages"),
+                "4": app("ZenNotes"),
+                "5": app("Discord"),
+                "6": open("/Applications/WhatsApp.localized/WhatsApp.app"),
                 "7": { ...open("raycast://extensions/raycast/clipboard-history/clipboard-history"), description: "Clipboard history" },
                 "8": { description: "Undo", to: [{ key_code: "z", modifiers: ["right_command"] }] },
                 "9": { description: "Redo", icon: { symbol: "arrow.uturn.forward" }, to: [{ key_code: "z", modifiers: ["right_command", "right_shift"] }] },
@@ -355,20 +355,19 @@ const rules: KarabinerRules[] = [
                         icon: { symbol: "minus.magnifyingglass" },
                         to: [{ shell_command: `/opt/homebrew/bin/hs -c "zoom('out')"` }],
                 },
-                // l = "L"ookup
+                // l = "L"ookup. Plain opens: with Zen's Settings > Links sending links
+                // from other apps to a Little Window, each lands in one.
                 l: {
                         icon: { symbol: "globe" },
-                        i: little("https://www.instagram.com/direct/t/5082114295174947/"),
+                        i: open("https://www.instagram.com/direct/t/5082114295174947/"),
                         d: app("Photo Booth"),
-                        y: little("https://youtube.com"),
-                        m: little("https://music.youtube.com"),
-                        t: little("https://mychtransit.org/map"),
-                        n: little("http://localhost:8080/"),
-                        s: little("https://twitch.tv"),
-                        c: little("https://canvas.unc.edu"),
-                        g: little("https://github.com"),
-                        x: littleClose(),
-                        o: littlePromote(),
+                        y: open("https://youtube.com"),
+                        m: open("https://music.youtube.com"),
+                        t: open("https://mychtransit.org/map"),
+                        n: open("http://localhost:8080/"),
+                        s: open("https://twitch.tv"),
+                        c: open("https://canvas.unc.edu"),
+                        g: open("https://github.com"),
                 },
                 // o = "Open" applications
                 o: {

@@ -123,7 +123,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Open -a 'Discord.app'",
+                "description": "Open -a 'ZenNotes.app'",
                 "to": [
                   {
                     "send_user_command": {
@@ -134,7 +134,7 @@
                     }
                   },
                   {
-                    "shell_command": "open -a 'Discord.app'"
+                    "shell_command": "open -a 'ZenNotes.app'"
                   }
                 ]
               },
@@ -154,7 +154,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Open /Applications/WhatsApp.localized/WhatsApp.app",
+                "description": "Open -a 'Discord.app'",
                 "to": [
                   {
                     "send_user_command": {
@@ -165,7 +165,7 @@
                     }
                   },
                   {
-                    "shell_command": "open /Applications/WhatsApp.localized/WhatsApp.app"
+                    "shell_command": "open -a 'Discord.app'"
                   }
                 ]
               },
@@ -185,7 +185,7 @@
                     "description": "Naga"
                   }
                 ],
-                "description": "Open -a 'Messages.app'",
+                "description": "Open /Applications/WhatsApp.localized/WhatsApp.app",
                 "to": [
                   {
                     "send_user_command": {
@@ -196,7 +196,7 @@
                     }
                   },
                   {
-                    "shell_command": "open -a 'Messages.app'"
+                    "shell_command": "open /Applications/WhatsApp.localized/WhatsApp.app"
                   }
                 ]
               },
@@ -28428,13 +28428,7 @@
                     }
                   },
                   {
-                    "send_user_command": {
-                      "payload": {
-                        "little": {
-                          "open": "https://www.instagram.com/direct/t/5082114295174947/"
-                        }
-                      }
-                    }
+                    "shell_command": "open https://www.instagram.com/direct/t/5082114295174947/"
                   }
                 ],
                 "description": "Open https://www.instagram.com/direct/t/5082114295174947/",
@@ -28498,13 +28492,7 @@
                     }
                   },
                   {
-                    "send_user_command": {
-                      "payload": {
-                        "little": {
-                          "open": "https://youtube.com"
-                        }
-                      }
-                    }
+                    "shell_command": "open https://youtube.com"
                   }
                 ],
                 "description": "Open https://youtube.com",
@@ -28536,13 +28524,7 @@
                     }
                   },
                   {
-                    "send_user_command": {
-                      "payload": {
-                        "little": {
-                          "open": "https://music.youtube.com"
-                        }
-                      }
-                    }
+                    "shell_command": "open https://music.youtube.com"
                   }
                 ],
                 "description": "Open https://music.youtube.com",
@@ -28574,13 +28556,7 @@
                     }
                   },
                   {
-                    "send_user_command": {
-                      "payload": {
-                        "little": {
-                          "open": "https://mychtransit.org/map"
-                        }
-                      }
-                    }
+                    "shell_command": "open https://mychtransit.org/map"
                   }
                 ],
                 "description": "Open https://mychtransit.org/map",
@@ -28612,13 +28588,7 @@
                     }
                   },
                   {
-                    "send_user_command": {
-                      "payload": {
-                        "little": {
-                          "open": "http://localhost:8080/"
-                        }
-                      }
-                    }
+                    "shell_command": "open http://localhost:8080/"
                   }
                 ],
                 "description": "Open http://localhost:8080/",
@@ -28650,13 +28620,7 @@
                     }
                   },
                   {
-                    "send_user_command": {
-                      "payload": {
-                        "little": {
-                          "open": "https://twitch.tv"
-                        }
-                      }
-                    }
+                    "shell_command": "open https://twitch.tv"
                   }
                 ],
                 "description": "Open https://twitch.tv",
@@ -28688,13 +28652,7 @@
                     }
                   },
                   {
-                    "send_user_command": {
-                      "payload": {
-                        "little": {
-                          "open": "https://canvas.unc.edu"
-                        }
-                      }
-                    }
+                    "shell_command": "open https://canvas.unc.edu"
                   }
                 ],
                 "description": "Open https://canvas.unc.edu",
@@ -28726,91 +28684,13 @@
                     }
                   },
                   {
-                    "send_user_command": {
-                      "payload": {
-                        "little": {
-                          "open": "https://github.com"
-                        }
-                      }
-                    }
+                    "shell_command": "open https://github.com"
                   }
                 ],
                 "description": "Open https://github.com",
                 "type": "basic",
                 "from": {
                   "key_code": "g",
-                  "modifiers": {
-                    "optional": [
-                      "any"
-                    ]
-                  }
-                },
-                "conditions": [
-                  {
-                    "type": "variable_if",
-                    "name": "hyper_sublayer_l",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "to": [
-                  {
-                    "send_user_command": {
-                      "payload": {
-                        "hud": "press",
-                        "code": "x"
-                      }
-                    }
-                  },
-                  {
-                    "send_user_command": {
-                      "payload": {
-                        "little": "close"
-                      }
-                    }
-                  }
-                ],
-                "description": "Close the web card",
-                "type": "basic",
-                "from": {
-                  "key_code": "x",
-                  "modifiers": {
-                    "optional": [
-                      "any"
-                    ]
-                  }
-                },
-                "conditions": [
-                  {
-                    "type": "variable_if",
-                    "name": "hyper_sublayer_l",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "to": [
-                  {
-                    "send_user_command": {
-                      "payload": {
-                        "hud": "press",
-                        "code": "o"
-                      }
-                    }
-                  },
-                  {
-                    "send_user_command": {
-                      "payload": {
-                        "little": "promote"
-                      }
-                    }
-                  }
-                ],
-                "description": "Open the web card's page in the browser",
-                "type": "basic",
-                "from": {
-                  "key_code": "o",
                   "modifiers": {
                     "optional": [
                       "any"

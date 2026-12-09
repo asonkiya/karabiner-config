@@ -183,22 +183,6 @@
           "icon": {
             "url": "https://github.com"
           }
-        },
-        {
-          "key": "X",
-          "code": "x",
-          "label": "Close the web card",
-          "icon": {
-            "symbol": "xmark.circle"
-          }
-        },
-        {
-          "key": "O",
-          "code": "o",
-          "label": "Open the web card's page in the browser",
-          "icon": {
-            "symbol": "arrow.up.forward.app"
-          }
         }
       ]
     },
@@ -823,25 +807,25 @@
         {
           "key": "4",
           "code": "4",
+          "label": "ZenNotes",
+          "icon": {
+            "app": "ZenNotes"
+          }
+        },
+        {
+          "key": "5",
+          "code": "5",
           "label": "Discord",
           "icon": {
             "app": "Discord"
           }
         },
         {
-          "key": "5",
-          "code": "5",
+          "key": "6",
+          "code": "6",
           "label": "WhatsApp",
           "icon": {
             "app": "/Applications/WhatsApp.localized/WhatsApp.app"
-          }
-        },
-        {
-          "key": "6",
-          "code": "6",
-          "label": "Messages",
-          "icon": {
-            "app": "Messages"
           }
         },
         {
@@ -1473,22 +1457,6 @@
           "icon": {
             "url": "https://github.com"
           }
-        },
-        {
-          "key": "X",
-          "code": "x",
-          "label": "Close the web card",
-          "icon": {
-            "symbol": "xmark.circle"
-          }
-        },
-        {
-          "key": "O",
-          "code": "o",
-          "label": "Open the web card's page in the browser",
-          "icon": {
-            "symbol": "arrow.up.forward.app"
-          }
         }
       ]
     },
@@ -2016,25 +1984,25 @@
         {
           "key": "4",
           "code": "4",
+          "label": "ZenNotes",
+          "icon": {
+            "app": "ZenNotes"
+          }
+        },
+        {
+          "key": "5",
+          "code": "5",
           "label": "Discord",
           "icon": {
             "app": "Discord"
           }
         },
         {
-          "key": "5",
-          "code": "5",
+          "key": "6",
+          "code": "6",
           "label": "WhatsApp",
           "icon": {
             "app": "/Applications/WhatsApp.localized/WhatsApp.app"
-          }
-        },
-        {
-          "key": "6",
-          "code": "6",
-          "label": "Messages",
-          "icon": {
-            "app": "Messages"
           }
         },
         {
@@ -2509,22 +2477,6 @@
           "icon": {
             "url": "https://github.com"
           }
-        },
-        {
-          "key": "X",
-          "code": "x",
-          "label": "Close the web card",
-          "icon": {
-            "symbol": "xmark.circle"
-          }
-        },
-        {
-          "key": "O",
-          "code": "o",
-          "label": "Open the web card's page in the browser",
-          "icon": {
-            "symbol": "arrow.up.forward.app"
-          }
         }
       ]
     },
@@ -2772,25 +2724,25 @@
         {
           "key": "4",
           "code": "4",
+          "label": "ZenNotes",
+          "icon": {
+            "app": "ZenNotes"
+          }
+        },
+        {
+          "key": "5",
+          "code": "5",
           "label": "Discord",
           "icon": {
             "app": "Discord"
           }
         },
         {
-          "key": "5",
-          "code": "5",
+          "key": "6",
+          "code": "6",
           "label": "WhatsApp",
           "icon": {
             "app": "/Applications/WhatsApp.localized/WhatsApp.app"
-          }
-        },
-        {
-          "key": "6",
-          "code": "6",
-          "label": "Messages",
-          "icon": {
-            "app": "Messages"
           }
         },
         {
@@ -3283,22 +3235,6 @@
           "icon": {
             "url": "https://github.com"
           }
-        },
-        {
-          "key": "X",
-          "code": "x",
-          "label": "Close the web card",
-          "icon": {
-            "symbol": "xmark.circle"
-          }
-        },
-        {
-          "key": "O",
-          "code": "o",
-          "label": "Open the web card's page in the browser",
-          "icon": {
-            "symbol": "arrow.up.forward.app"
-          }
         }
       ]
     },
@@ -3635,25 +3571,25 @@
         {
           "key": "4",
           "code": "4",
+          "label": "ZenNotes",
+          "icon": {
+            "app": "ZenNotes"
+          }
+        },
+        {
+          "key": "5",
+          "code": "5",
           "label": "Discord",
           "icon": {
             "app": "Discord"
           }
         },
         {
-          "key": "5",
-          "code": "5",
+          "key": "6",
+          "code": "6",
           "label": "WhatsApp",
           "icon": {
             "app": "/Applications/WhatsApp.localized/WhatsApp.app"
-          }
-        },
-        {
-          "key": "6",
-          "code": "6",
-          "label": "Messages",
-          "icon": {
-            "app": "Messages"
           }
         },
         {

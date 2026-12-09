@@ -13,9 +13,9 @@ Caps Lock is the **Hyper** key (⌃⌥⇧⌘). Hold Hyper, tap a sublayer key, t
 | `Naga 1` | Open default browser |
 | `Naga 2` | Open iTerm |
 | `Naga 3` | Open Claude |
-| `Naga 4` | Open Discord |
-| `Naga 5` | Open WhatsApp |
-| `Naga 6` | Open Messages |
+| `Naga 4` | Open ZenNotes |
+| `Naga 5` | Open Discord |
+| `Naga 6` | Open WhatsApp |
 | `Naga 7` | Clipboard history |
 | `Naga 8` | Undo |
 | `Naga 9` | Redo |
@@ -67,8 +67,6 @@ Caps Lock is the **Hyper** key (⌃⌥⇧⌘). Hold Hyper, tap a sublayer key, t
 | `L S` | Open twitch.tv |
 | `L C` | Open canvas.unc.edu |
 | `L G` | Open github.com |
-| `L X` | Close the web card |
-| `L O` | Open the web card's page in the browser |
 
 ### `Hyper W` — Window
 
