@@ -46,7 +46,6 @@ Caps Lock is the **Hyper** key (⌃⌥⇧⌘). Hold Hyper, tap a sublayer key, t
 | `O N` | Open ZenNotes |
 | `O T` | Open iTerm & switch to programming mode |
 | `O Z` | Open zoom.us |
-| `O R` | Open Rstudio |
 | `O F` | Open Finder |
 | `O M` | Open Messages |
 | `O P` | Open iPhone Mirroring |

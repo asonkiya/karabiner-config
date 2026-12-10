@@ -378,7 +378,6 @@ const rules: KarabinerRules[] = [
                         n: app("ZenNotes"),
                         t: appAndSwitchMode("iTerm", "programming"),
                         z: app("zoom.us"),
-                        r: app("Rstudio"),
                         f: app("Finder"),
                         m: app("Messages"),
                         p: app("iPhone Mirroring"),

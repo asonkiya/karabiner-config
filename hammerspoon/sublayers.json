@@ -52,14 +52,6 @@
           }
         },
         {
-          "key": "R",
-          "code": "r",
-          "label": "Rstudio",
-          "icon": {
-            "app": "Rstudio"
-          }
-        },
-        {
           "key": "F",
           "code": "f",
           "label": "Finder",
@@ -1326,14 +1318,6 @@
           }
         },
         {
-          "key": "R",
-          "code": "r",
-          "label": "Rstudio",
-          "icon": {
-            "app": "Rstudio"
-          }
-        },
-        {
           "key": "F",
           "code": "f",
           "label": "Finder",
@@ -2346,14 +2330,6 @@
           }
         },
         {
-          "key": "R",
-          "code": "r",
-          "label": "Rstudio",
-          "icon": {
-            "app": "Rstudio"
-          }
-        },
-        {
           "key": "F",
           "code": "f",
           "label": "Finder",
@@ -3101,14 +3077,6 @@
           "label": "Zoom.us",
           "icon": {
             "app": "zoom.us"
-          }
-        },
-        {
-          "key": "R",
-          "code": "r",
-          "label": "Rstudio",
-          "icon": {
-            "app": "Rstudio"
           }
         },
         {
