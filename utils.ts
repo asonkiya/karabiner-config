@@ -57,7 +57,7 @@ export const HUD_RENDERER: HudRenderer = "native";
 
 export type HudMessage =
         | { hud: "show"; layer: string } // sublayer key / Hyper down ("_top" = Hyper alone)
-        | { hud: "press"; code: string } // a command fired
+        | { hud: "press"; code: string; menu?: string } // a command fired; `menu` names the wheel it belongs to (usage log)
         | { hud: "hide" }; // key released
 
 /**
@@ -80,7 +80,7 @@ export function hudEvent(message: HudMessage): To {
         if (HUD_RENDERER === "hammerspoon") {
                 const params =
                         message.hud === "show" ? { show: message.layer }
-                        : message.hud === "press" ? { press: message.code }
+                        : message.hud === "press" ? { press: message.code } // no usage log on this renderer
                         : { hide: "1" };
                 return hsEvent("hud", params);
         }
@@ -189,10 +189,13 @@ function stripIcon(cmd: LayerCommand): Omit<LayerCommand, "icon"> {
  * wheel can light up the wedge that was just triggered (a no-op when no
  * wheel is showing). It goes FIRST: Karabiner only auto-repeats the last
  * event of a `to` list, so appending it would stop held commands (volume,
- * window nudges) from repeating.
+ * window nudges) from repeating. `menu` is the wheel the binding is listed on
+ * in sublayers.json (a sublayer key, "<key>.<step>", "_top", "_keys", a device
+ * menu): the agent appends menu + code to the usage log (hud/ Usage.swift),
+ * which `yarn usage` reads. One line per press, never per auto-repeat.
  */
-function withHudPress(key: KeyCode, to: To[], enabled = true): To[] {
-        return enabled ? [hudEvent({ hud: "press", code: key }), ...to] : to;
+function withHudPress(key: KeyCode, to: To[], menu: string, enabled = true): To[] {
+        return enabled ? [hudEvent({ hud: "press", code: key, menu }), ...to] : to;
 }
 
 /**
@@ -216,11 +219,13 @@ export function keysWheelHold(): LayerCommand {
  * collects a mode's bare keys into its `_keys` wheel, which the HUD shows on
  * its own when the mode is entered, and the ping lights the wedge that fired.
  * `icon` overrides the inferred wedge icon (kept in HUD_ICONS, never emitted).
+ * `menu` is the HUD menu cheatsheet.ts files the key under (a mode's `_keys`).
  */
 export function bareKey(
         key: KeyCode,
         command: LayerCommand,
-        conditions: NonNullable<Manipulator["conditions"]>
+        conditions: NonNullable<Manipulator["conditions"]>,
+        menu = "_keys"
 ): Manipulator {
         const { icon, conditions: own, to, ...rest } = command;
         const m: Manipulator = {
@@ -228,7 +233,7 @@ export function bareKey(
                 from: { key_code: key },
                 conditions: [...conditions, ...(own ?? [])],
                 ...rest,
-                to: withHudPress(key, to),
+                to: withHudPress(key, to, menu),
         };
         if (icon) HUD_ICONS.set(m, icon);
         return m;
@@ -275,7 +280,7 @@ export function deviceKeys(
                 description: `${name} keys`,
                 // JS lists "0" ahead of every other key; the row it sits on ends with it.
                 manipulators: ordered(Object.keys(bindings) as KeyCode[], [..."123456789"] as KeyCode[]).map((key) =>
-                        bareKey(key, bindings[key]!, [{ type: "device_if", identifiers, description: name }])
+                        bareKey(key, bindings[key]!, [{ type: "device_if", identifiers, description: name }], deviceMenu(name))
                 ),
         };
 }
@@ -406,18 +411,18 @@ export function createHyperSubLayer(
                 ...extraConditions,
         ];
         // A DynamicMenu's keys, minus any the map binds itself: each runs `<run> <key>`.
-        const dynamicCommands = (d: DynamicMenu | undefined, taken: object, conditions: NonNullable<Manipulator["conditions"]>, after: To[] = []): Manipulator[] =>
+        const dynamicCommands = (d: DynamicMenu | undefined, taken: object, conditions: NonNullable<Manipulator["conditions"]>, after: To[] = [], menu: string = sublayer_key): Manipulator[] =>
                 dynKeys(d).filter((k) => !(k in taken)).map((k) => {
-                        const m = command(k, { description: d!.description, to: [{ shell_command: `${d!.run} ${k}` }, ...after] }, conditions);
+                        const m = command(k, { description: d!.description, to: [{ shell_command: `${d!.run} ${k}` }, ...after] }, conditions, menu);
                         HUD_DYNAMIC.set(m, d!.list);
                         return m;
                 });
-        const command = (command_key: KeyCode, cmd: LayerCommand, conditions: NonNullable<Manipulator["conditions"]>): Manipulator => {
+        const command = (command_key: KeyCode, cmd: LayerCommand, conditions: NonNullable<Manipulator["conditions"]>, menu: string = sublayer_key): Manipulator => {
                 const m: Manipulator = {
                         ...stripIcon(cmd),
                         type: "basic",
                         from: { key_code: command_key, modifiers: { optional: ["any"] } },
-                        to: withHudPress(command_key, cmd.to, commands.hud !== false),
+                        to: withHudPress(command_key, cmd.to, menu, commands.hud !== false),
                         conditions,
                 };
                 if (cmd.icon) HUD_ICONS.set(m, cmd.icon);
@@ -435,9 +440,9 @@ export function createHyperSubLayer(
                                         command(k, {
                                                 ...cmds[k]!,
                                                 to: [...cmds[k]!.to, { set_variable: { name: stepVar(stepKey), value: 0 } }],
-                                        }, on)
+                                        }, on, `${sublayer_key}.${stepKey}`)
                                 ),
-                                ...dynamicCommands(step.dynamic, cmds, on, [{ set_variable: { name: stepVar(stepKey), value: 0 } }]),
+                                ...dynamicCommands(step.dynamic, cmds, on, [{ set_variable: { name: stepVar(stepKey), value: 0 } }], `${sublayer_key}.${stepKey}`),
                         ];
                 }),
                 // Define the individual commands that are meant to trigger in the sublayer
@@ -492,7 +497,7 @@ export function createHyperSubLayers(
                                 },
                         },
                         // Lights the wedge on the top-level (Hyper) wheel.
-                        to: withHudPress(key, value.to),
+                        to: withHudPress(key, value.to, "_top"),
                         conditions: [
                                 {
                                         type: "variable_if",

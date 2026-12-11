@@ -46,7 +46,10 @@ final class HUDController: Overlay {
         case "show":
             if let layer = d["layer"] as? String { show(layer) }
         case "press":
-            if let code = d["code"] as? String { press(code) }
+            if let code = d["code"] as? String {
+                if let menu = d["menu"] as? String { Usage.record(menu: menu, code: code) }
+                press(code)
+            }
         case "hide":
             hide()
         default:

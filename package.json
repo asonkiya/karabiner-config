@@ -13,6 +13,7 @@
   "scripts": {
     "build": "tsm rules.ts && tsm cheatsheet.ts",
     "watch": "nodemon --exec yarn build -e ts",
-    "cheatsheet": "tsm cheatsheet.ts"
+    "cheatsheet": "tsm cheatsheet.ts",
+    "usage": "tsm usage.ts"
   }
 }

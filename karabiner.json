@@ -36,7 +36,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -67,7 +68,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -98,7 +100,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -129,7 +132,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -160,7 +164,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -191,7 +196,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -222,7 +228,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -253,7 +260,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "8"
+                        "code": "8",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -287,7 +295,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "9"
+                        "code": "9",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -322,7 +331,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -356,7 +366,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "hyphen"
+                        "code": "hyphen",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -390,7 +401,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "equal_sign"
+                        "code": "equal_sign",
+                        "menu": "_naga"
                       }
                     }
                   },
@@ -559,7 +571,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "semicolon"
+                        "code": "semicolon",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -841,7 +854,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "spacebar"
+                        "code": "spacebar",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -1413,7 +1427,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "s"
                       }
                     }
                   },
@@ -1459,7 +1474,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "s"
                       }
                     }
                   },
@@ -1505,7 +1521,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "s"
                       }
                     }
                   },
@@ -1551,7 +1568,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "s"
                       }
                     }
                   },
@@ -1597,7 +1615,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "j"
+                        "code": "j",
+                        "menu": "s"
                       }
                     }
                   },
@@ -1643,7 +1662,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "s"
                       }
                     }
                   },
@@ -1689,7 +1709,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "s"
                       }
                     }
                   },
@@ -1736,7 +1757,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "s"
                       }
                     }
                   },
@@ -1783,7 +1805,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "v"
+                        "code": "v",
+                        "menu": "s"
                       }
                     }
                   },
@@ -2561,7 +2584,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -2851,7 +2875,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "j"
+                        "code": "j",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -3141,7 +3166,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -3721,7 +3747,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "a"
                       }
                     }
                   },
@@ -3768,7 +3795,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
+                        "code": "g",
+                        "menu": "a"
                       }
                     }
                   },
@@ -4110,7 +4138,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "m"
                       }
                     }
                   },
@@ -4175,7 +4204,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "m"
                       }
                     }
                   },
@@ -4240,7 +4270,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "m"
                       }
                     }
                   },
@@ -4601,7 +4632,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "c"
                       }
                     }
                   },
@@ -4651,7 +4683,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "c"
                       }
                     }
                   },
@@ -4701,7 +4734,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "c"
                       }
                     }
                   },
@@ -4751,7 +4785,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "c"
                       }
                     }
                   },
@@ -4801,7 +4836,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "c"
                       }
                     }
                   },
@@ -4851,7 +4887,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "c"
                       }
                     }
                   },
@@ -4901,7 +4938,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "c"
                       }
                     }
                   },
@@ -4951,7 +4989,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5001,7 +5040,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "8"
+                        "code": "8",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5051,7 +5091,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "9"
+                        "code": "9",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5101,7 +5142,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "a"
+                        "code": "a",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5151,7 +5193,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "b"
+                        "code": "b",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5201,7 +5244,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5251,7 +5295,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "e"
+                        "code": "e",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5301,7 +5346,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "f"
+                        "code": "f",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5351,7 +5397,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
+                        "code": "g",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5401,7 +5448,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5451,7 +5499,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5501,7 +5550,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "j"
+                        "code": "j",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5551,7 +5601,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5601,7 +5652,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "l"
+                        "code": "l",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5651,7 +5703,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5701,7 +5754,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "n"
+                        "code": "n",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5751,7 +5805,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "o"
+                        "code": "o",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5801,7 +5856,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5851,7 +5907,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5901,7 +5958,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "c"
                       }
                     }
                   },
@@ -5951,7 +6009,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "c"
                       }
                     }
                   },
@@ -6001,7 +6060,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "c"
                       }
                     }
                   },
@@ -6051,7 +6111,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "c"
                       }
                     }
                   },
@@ -6101,7 +6162,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "v"
+                        "code": "v",
+                        "menu": "c"
                       }
                     }
                   },
@@ -6151,7 +6213,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "c"
                       }
                     }
                   },
@@ -6201,7 +6264,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "x"
+                        "code": "x",
+                        "menu": "c"
                       }
                     }
                   },
@@ -6251,7 +6315,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "y"
+                        "code": "y",
+                        "menu": "c"
                       }
                     }
                   },
@@ -6301,7 +6366,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "z"
+                        "code": "z",
+                        "menu": "c"
                       }
                     }
                   },
@@ -6356,7 +6422,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "y"
+                        "code": "y",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -6641,7 +6708,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -6926,7 +6994,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -7497,7 +7566,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "e"
+                        "code": "e",
+                        "menu": "r"
                       }
                     }
                   },
@@ -7544,7 +7614,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "r"
                       }
                     }
                   },
@@ -7591,7 +7662,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "r"
                       }
                     }
                   },
@@ -7644,7 +7716,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "slash"
+                        "code": "slash",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -7929,7 +8002,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "f"
+                        "code": "f",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -8214,7 +8288,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -8499,7 +8574,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -8784,7 +8860,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "n"
+                        "code": "n",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -9068,7 +9145,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -9358,7 +9436,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -9648,7 +9727,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -9939,7 +10019,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "spacebar"
+                        "code": "spacebar",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -10225,7 +10306,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "spacebar"
+                        "code": "spacebar",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -10797,7 +10879,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -10845,7 +10928,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -10893,7 +10977,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -10941,7 +11026,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -10989,7 +11075,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -11037,7 +11124,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -11085,7 +11173,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -11133,7 +11222,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -11181,7 +11271,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -11229,7 +11320,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -11277,7 +11369,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -11325,7 +11418,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -11373,7 +11467,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "g.hyphen"
                       }
                     }
                   },
@@ -11421,7 +11516,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11458,7 +11554,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11495,7 +11592,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11532,7 +11630,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11569,7 +11668,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11606,7 +11706,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11643,7 +11744,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11680,7 +11782,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11717,7 +11820,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11754,7 +11858,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11791,7 +11896,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11828,7 +11934,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11865,7 +11972,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11902,7 +12010,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "equal_sign"
+                        "code": "equal_sign",
+                        "menu": "g"
                       }
                     }
                   },
@@ -11939,7 +12048,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "hyphen"
+                        "code": "hyphen",
+                        "menu": "g"
                       }
                     }
                   },
@@ -12278,7 +12388,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "a"
+                        "code": "a",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12326,7 +12437,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "b"
+                        "code": "b",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12374,7 +12486,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12422,7 +12535,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12470,7 +12584,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "e"
+                        "code": "e",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12518,7 +12633,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "f"
+                        "code": "f",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12566,7 +12682,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
+                        "code": "g",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12614,7 +12731,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12662,7 +12780,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12710,7 +12829,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12758,7 +12878,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "l"
+                        "code": "l",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12806,7 +12927,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12854,7 +12976,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "o"
+                        "code": "o",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12902,7 +13025,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12950,7 +13074,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -12998,7 +13123,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13046,7 +13172,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13094,7 +13221,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13142,7 +13270,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13190,7 +13319,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "v"
+                        "code": "v",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13238,7 +13368,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13286,7 +13417,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "x"
+                        "code": "x",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13334,7 +13466,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "y"
+                        "code": "y",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13382,7 +13515,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "z"
+                        "code": "z",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13430,7 +13564,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13478,7 +13613,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13526,7 +13662,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13574,7 +13711,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13622,7 +13760,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13670,7 +13809,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13718,7 +13858,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13766,7 +13907,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "8"
+                        "code": "8",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13814,7 +13956,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "9"
+                        "code": "9",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13862,7 +14005,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -13910,7 +14054,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "a"
+                        "code": "a",
+                        "menu": "j"
                       }
                     }
                   },
@@ -13947,7 +14092,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "b"
+                        "code": "b",
+                        "menu": "j"
                       }
                     }
                   },
@@ -13984,7 +14130,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14021,7 +14168,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14058,7 +14206,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "e"
+                        "code": "e",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14095,7 +14244,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "f"
+                        "code": "f",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14132,7 +14282,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
+                        "code": "g",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14169,7 +14320,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14206,7 +14358,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14243,7 +14396,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14280,7 +14434,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "l"
+                        "code": "l",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14317,7 +14472,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14354,7 +14510,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "o"
+                        "code": "o",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14391,7 +14548,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14428,7 +14586,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14465,7 +14624,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14502,7 +14662,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14539,7 +14700,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14576,7 +14738,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14613,7 +14776,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "v"
+                        "code": "v",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14650,7 +14814,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14687,7 +14852,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "x"
+                        "code": "x",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14724,7 +14890,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "y"
+                        "code": "y",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14761,7 +14928,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "z"
+                        "code": "z",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14798,7 +14966,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14835,7 +15004,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14872,7 +15042,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14909,7 +15080,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14946,7 +15118,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "j"
                       }
                     }
                   },
@@ -14983,7 +15156,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "j"
                       }
                     }
                   },
@@ -15020,7 +15194,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "j"
                       }
                     }
                   },
@@ -15057,7 +15232,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "8"
+                        "code": "8",
+                        "menu": "j"
                       }
                     }
                   },
@@ -15094,7 +15270,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "9"
+                        "code": "9",
+                        "menu": "j"
                       }
                     }
                   },
@@ -15131,7 +15308,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "j"
                       }
                     }
                   },
@@ -15168,7 +15346,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "n"
+                        "code": "n",
+                        "menu": "j"
                       }
                     }
                   },
@@ -15509,7 +15688,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "a"
+                        "code": "a",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -15559,7 +15739,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "b"
+                        "code": "b",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -15609,7 +15790,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -15659,7 +15841,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -15709,7 +15892,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "e"
+                        "code": "e",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -15759,7 +15943,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "f"
+                        "code": "f",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -15809,7 +15994,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
+                        "code": "g",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -15859,7 +16045,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -15909,7 +16096,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -15959,7 +16147,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16009,7 +16198,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "l"
+                        "code": "l",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16059,7 +16249,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16109,7 +16300,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "o"
+                        "code": "o",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16159,7 +16351,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16209,7 +16402,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16259,7 +16453,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16309,7 +16504,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16359,7 +16555,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16409,7 +16606,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16459,7 +16657,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "v"
+                        "code": "v",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16509,7 +16708,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16559,7 +16759,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "x"
+                        "code": "x",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16609,7 +16810,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "y"
+                        "code": "y",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16659,7 +16861,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "z"
+                        "code": "z",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16709,7 +16912,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16759,7 +16963,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16809,7 +17014,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16859,7 +17065,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16909,7 +17116,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -16959,7 +17167,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -17009,7 +17218,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -17059,7 +17269,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "8"
+                        "code": "8",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -17109,7 +17320,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "9"
+                        "code": "9",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -17159,7 +17371,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "j.n"
                       }
                     }
                   },
@@ -17209,7 +17422,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "a"
+                        "code": "a",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17248,7 +17462,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "b"
+                        "code": "b",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17287,7 +17502,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17326,7 +17542,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17365,7 +17582,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "e"
+                        "code": "e",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17404,7 +17622,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "f"
+                        "code": "f",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17443,7 +17662,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
+                        "code": "g",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17482,7 +17702,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17521,7 +17742,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17560,7 +17782,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17599,7 +17822,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "l"
+                        "code": "l",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17638,7 +17862,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17677,7 +17902,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "o"
+                        "code": "o",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17716,7 +17942,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17755,7 +17982,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17794,7 +18022,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17833,7 +18062,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17872,7 +18102,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17911,7 +18142,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17950,7 +18182,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "v"
+                        "code": "v",
+                        "menu": "j"
                       }
                     }
                   },
@@ -17989,7 +18222,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18028,7 +18262,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "x"
+                        "code": "x",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18067,7 +18302,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "y"
+                        "code": "y",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18106,7 +18342,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "z"
+                        "code": "z",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18145,7 +18382,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18184,7 +18422,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18223,7 +18462,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18262,7 +18502,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18301,7 +18542,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18340,7 +18582,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18379,7 +18622,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18418,7 +18662,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "8"
+                        "code": "8",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18457,7 +18702,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "9"
+                        "code": "9",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18496,7 +18742,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18535,7 +18782,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "n"
+                        "code": "n",
+                        "menu": "j"
                       }
                     }
                   },
@@ -18589,7 +18837,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "return_or_enter"
+                        "code": "return_or_enter",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -18862,7 +19111,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -19143,7 +19393,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -19424,7 +19675,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -19705,7 +19957,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -19986,7 +20239,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -20267,7 +20521,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -20547,7 +20802,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "b"
+                        "code": "b",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -20828,7 +21084,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "y"
+                        "code": "y",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -21103,7 +21360,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -21658,7 +21916,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "c"
                       }
                     }
                   },
@@ -21698,7 +21957,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "c"
                       }
                     }
                   },
@@ -21738,7 +21998,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "c"
                       }
                     }
                   },
@@ -21778,7 +22039,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "c"
                       }
                     }
                   },
@@ -21818,7 +22080,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "c"
                       }
                     }
                   },
@@ -21858,7 +22121,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "c"
                       }
                     }
                   },
@@ -21898,7 +22162,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "c"
                       }
                     }
                   },
@@ -21938,7 +22203,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "c"
                       }
                     }
                   },
@@ -21978,7 +22244,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "8"
+                        "code": "8",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22018,7 +22285,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "9"
+                        "code": "9",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22058,7 +22326,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "a"
+                        "code": "a",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22098,7 +22367,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "b"
+                        "code": "b",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22138,7 +22408,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22178,7 +22449,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "e"
+                        "code": "e",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22218,7 +22490,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "f"
+                        "code": "f",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22258,7 +22531,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
+                        "code": "g",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22298,7 +22572,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22338,7 +22613,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22378,7 +22654,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "j"
+                        "code": "j",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22418,7 +22695,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22458,7 +22736,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "l"
+                        "code": "l",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22498,7 +22777,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22538,7 +22818,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "n"
+                        "code": "n",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22578,7 +22859,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "o"
+                        "code": "o",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22618,7 +22900,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22658,7 +22941,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22698,7 +22982,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22738,7 +23023,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22778,7 +23064,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22818,7 +23105,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22858,7 +23146,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "v"
+                        "code": "v",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22898,7 +23187,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22938,7 +23228,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "x"
+                        "code": "x",
+                        "menu": "c"
                       }
                     }
                   },
@@ -22978,7 +23269,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "y"
+                        "code": "y",
+                        "menu": "c"
                       }
                     }
                   },
@@ -23018,7 +23310,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "z"
+                        "code": "z",
+                        "menu": "c"
                       }
                     }
                   },
@@ -23343,7 +23636,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "k"
                       }
                     }
                   },
@@ -23379,7 +23673,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "k"
                       }
                     }
                   },
@@ -23416,7 +23711,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "k"
                       }
                     }
                   },
@@ -23453,7 +23749,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "k"
                       }
                     }
                   },
@@ -23490,7 +23787,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "b"
+                        "code": "b",
+                        "menu": "k"
                       }
                     }
                   },
@@ -23527,7 +23825,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "k"
                       }
                     }
                   },
@@ -23564,7 +23863,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "x"
+                        "code": "x",
+                        "menu": "k"
                       }
                     }
                   },
@@ -23601,7 +23901,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "o"
+                        "code": "o",
+                        "menu": "k"
                       }
                     }
                   },
@@ -23639,7 +23940,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "k"
                       }
                     }
                   },
@@ -23963,7 +24265,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "o"
                       }
                     }
                   },
@@ -24286,7 +24589,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24323,7 +24627,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "a"
+                        "code": "a",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24360,7 +24665,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24397,7 +24703,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24434,7 +24741,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "l"
+                        "code": "l",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24471,7 +24779,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24508,7 +24817,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "b"
+                        "code": "b",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24545,7 +24855,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24582,7 +24893,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "z"
+                        "code": "z",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24619,7 +24931,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "g"
                       }
                     }
                   },
@@ -24941,7 +25254,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "h"
+                        "code": "h",
+                        "menu": "s"
                       }
                     }
                   },
@@ -24984,7 +25298,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "j"
+                        "code": "j",
+                        "menu": "s"
                       }
                     }
                   },
@@ -25027,7 +25342,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "s"
                       }
                     }
                   },
@@ -25070,7 +25386,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "l"
+                        "code": "l",
+                        "menu": "s"
                       }
                     }
                   },
@@ -25113,7 +25430,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "n"
+                        "code": "n",
+                        "menu": "s"
                       }
                     }
                   },
@@ -25156,7 +25474,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "x"
+                        "code": "x",
+                        "menu": "s"
                       }
                     }
                   },
@@ -25202,7 +25521,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "hyphen"
+                        "code": "hyphen",
+                        "menu": "s"
                       }
                     }
                   },
@@ -26146,7 +26466,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26190,7 +26511,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26227,7 +26549,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26264,7 +26587,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "right_arrow"
+                        "code": "right_arrow",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26301,7 +26625,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "1"
+                        "code": "1",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26338,7 +26663,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "2"
+                        "code": "2",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26375,7 +26701,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "3"
+                        "code": "3",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26412,7 +26739,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "4"
+                        "code": "4",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26449,7 +26777,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "5"
+                        "code": "5",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26486,7 +26815,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "6"
+                        "code": "6",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26523,7 +26853,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "7"
+                        "code": "7",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26560,7 +26891,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "0"
+                        "code": "0",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26597,7 +26929,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26634,7 +26967,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26671,7 +27005,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "q"
+                        "code": "q",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26708,7 +27043,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26745,7 +27081,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "r"
+                        "code": "r",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26781,7 +27118,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "x"
+                        "code": "x",
+                        "menu": "_keys"
                       }
                     }
                   },
@@ -26805,7 +27143,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "e"
+                        "code": "e",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -27075,7 +27414,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -27345,7 +27685,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -27615,7 +27956,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "equal_sign"
+                        "code": "equal_sign",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -27882,7 +28224,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "hyphen"
+                        "code": "hyphen",
+                        "menu": "_top"
                       }
                     }
                   },
@@ -28423,7 +28766,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "l"
                       }
                     }
                   },
@@ -28455,7 +28799,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "l"
                       }
                     }
                   },
@@ -28487,7 +28832,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "y"
+                        "code": "y",
+                        "menu": "l"
                       }
                     }
                   },
@@ -28519,7 +28865,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "l"
                       }
                     }
                   },
@@ -28551,7 +28898,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "l"
                       }
                     }
                   },
@@ -28583,7 +28931,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "n"
+                        "code": "n",
+                        "menu": "l"
                       }
                     }
                   },
@@ -28615,7 +28964,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "s"
+                        "code": "s",
+                        "menu": "l"
                       }
                     }
                   },
@@ -28647,7 +28997,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "l"
                       }
                     }
                   },
@@ -28679,7 +29030,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
+                        "code": "g",
+                        "menu": "l"
                       }
                     }
                   },
@@ -28992,7 +29344,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "g"
+                        "code": "g",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29023,7 +29376,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "e"
+                        "code": "e",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29055,7 +29409,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "d"
+                        "code": "d",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29087,7 +29442,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "n"
+                        "code": "n",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29119,7 +29475,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "t"
+                        "code": "t",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29169,7 +29526,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "z"
+                        "code": "z",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29201,7 +29559,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "f"
+                        "code": "f",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29233,7 +29592,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29265,7 +29625,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "p"
+                        "code": "p",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29297,7 +29658,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "c"
+                        "code": "c",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29329,7 +29691,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "v"
+                        "code": "v",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29361,7 +29724,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "w"
+                        "code": "w",
+                        "menu": "o"
                       }
                     }
                   },
@@ -29674,7 +30038,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "semicolon"
+                        "code": "semicolon",
+                        "menu": "w"
                       }
                     }
                   },
@@ -29709,7 +30074,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "j"
+                        "code": "j",
+                        "menu": "w"
                       }
                     }
                   },
@@ -29744,7 +30110,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "k"
+                        "code": "k",
+                        "menu": "w"
                       }
                     }
                   },
@@ -29778,7 +30145,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "m"
+                        "code": "m",
+                        "menu": "w"
                       }
                     }
                   },
@@ -29811,7 +30179,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "f"
+                        "code": "f",
+                        "menu": "w"
                       }
                     }
                   },
@@ -29847,7 +30216,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "i"
+                        "code": "i",
+                        "menu": "w"
                       }
                     }
                   },
@@ -29883,7 +30253,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "o"
+                        "code": "o",
+                        "menu": "w"
                       }
                     }
                   },
@@ -29919,7 +30290,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "u"
+                        "code": "u",
+                        "menu": "w"
                       }
                     }
                   },
@@ -29951,7 +30323,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "n"
+                        "code": "n",
+                        "menu": "w"
                       }
                     }
                   },
@@ -29986,7 +30359,8 @@
                     "send_user_command": {
                       "payload": {
                         "hud": "press",
-                        "code": "l"
+                        "code": "l",
+                        "menu": "w"
                       }
                     }
                   },
